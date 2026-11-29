@@ -109,7 +109,7 @@ Agents facilitate the interaction from clients with canisters on the Internet Co
 
 ### JavaScript/TypeScript
 
-* [agent-js](https://github.com/dfinity/agent-js) ⭐ 171 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-25 - Collection of libraries to interact with the IC using JavaScript.
+* [agent-js](https://github.com/dfinity/agent-js) ⭐ 171 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29 - Collection of libraries to interact with the IC using JavaScript.
 * [ic-js](https://github.com/dfinity/ic-js) ⭐ 81 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-23 - Collection of libraries for interfacing with the Internet Computer.
 * [ic-use-siwe-identity](https://github.com/kristoferlund/ic-siwe/tree/main/packages/ic-use-siwe-identity) ⭐ 33 | 🐛 2 | 🌐 Rust | 📅 2025-09-12 - React hook for easy frontend integration with SIWE (Sign in with Ethereum) enabled canisters.
 * [node-ic0](https://github.com/dfinity/node-ic0) ⭐ 19 | 🐛 5 | 🌐 TypeScript | 📅 2026-04-09 - The ic0 package is a simple, straightforward way to interact with canisters running on the IC.
@@ -131,7 +131,7 @@ Agents facilitate the interaction from clients with canisters on the Internet Co
 
 ### Dart/Flutter
 
-* [agent\_dart](https://github.com/AstroxNetwork/agent_dart) ⭐ 111 | 🐛 39 | 🌐 Dart | 📅 2025-09-02 - Framework to build mobile applications.
+* [agent\_dart](https://github.com/AstroxNetwork/agent_dart) ⭐ 110 | 🐛 39 | 🌐 Dart | 📅 2025-09-02 - Framework to build mobile applications.
 
 ### Go
 
@@ -182,11 +182,11 @@ Agents facilitate the interaction from clients with canisters on the Internet Co
 
 ### JavaScript/TypeScript
 
-* [Azle](https://github.com/demergent-labs/azle) ⭐ 228 | 🐛 459 | 🌐 TypeScript | 📅 2026-11-27 - TypeScript CDK.
+* [Azle](https://github.com/demergent-labs/azle) ⭐ 228 | 🐛 459 | 🌐 TypeScript | 📅 2026-11-28 - TypeScript CDK.
 
 ### Python
 
-* [Kybra](https://github.com/demergent-labs/kybra) ⭐ 91 | 🐛 52 | 🌐 Rust | 📅 2025-05-31 - Python CDK.
+* [Kybra](https://github.com/demergent-labs/kybra) ⭐ 90 | 🐛 52 | 🌐 Rust | 📅 2025-05-31 - Python CDK.
 
 ### Solidity
 
@@ -264,13 +264,13 @@ Agents facilitate the interaction from clients with canisters on the Internet Co
 
 ### Orchestrating
 
-* [Canic](https://github.com/dragginzgame/canic) ⭐ 0 | 🐛 5 | 🌐 Rust | 📅 2026-11-27 - A Rust toolkit for orchestrating Internet Computer (IC) canisters at scale.
+* [Canic](https://github.com/dragginzgame/canic) ⭐ 0 | 🐛 5 | 🌐 Rust | 📅 2026-11-28 - A Rust toolkit for orchestrating Internet Computer (IC) canisters at scale.
 
 ## Motoko
 
 Motoko is a safe, simple, actor-based programming language for authoring Internet Computer (IC) canister smart contracts.
 
-* [Motoko GitHub Repository](https://github.com/dfinity/motoko) ⭐ 593 | 🐛 250 | 🌐 OCaml | 📅 2026-11-28 - The home of the Motoko language.
+* [Motoko GitHub Repository](https://github.com/dfinity/motoko) ⭐ 593 | 🐛 252 | 🌐 OCaml | 📅 2026-11-29 - The home of the Motoko language.
 * [Blocks](https://github.com/Blocks-Editor/blocks) ⭐ 163 | 🐛 28 | 🌐 JavaScript | 📅 2023-09-13 - Online low-code editor for Motoko.
 * [Awesome Motoko](https://github.com/ic123-xyz/awesome-motoko) ⭐ 119 | 🐛 0 | 📅 2025-11-25 - Awesome list focused on Motoko.
 * [Motoko Formatter](https://github.com/dfinity/prettier-plugin-motoko) ⭐ 28 | 🐛 9 | 🌐 TypeScript | 📅 2026-10-27 - A configurable Prettier plugin for Motoko.
@@ -317,7 +317,7 @@ Candid is an interface description language (IDL) for interacting with canisters
 
 #### C++
 
-* [icpp-candid](https://github.com/icppWorld/icpp-candid) ⭐ 2 | 🐛 1 | 🌐 C++ | 📅 2026-11-27 - C++ Candid Library.
+* [icpp-candid](https://github.com/icppWorld/icpp-candid) ⭐ 2 | 🐛 1 | 🌐 C++ | 📅 2026-11-29 - C++ Candid Library.
 
 #### Dart
 
@@ -341,7 +341,7 @@ Candid is an interface description language (IDL) for interacting with canisters
 
 #### JavaScript/TypeScript
 
-* [@dfinity/candid](https://github.com/dfinity/agent-js/tree/main/packages/candid) ⭐ 171 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-25 - JavaScript and TypeScript library for Candid.
+* [@dfinity/candid](https://github.com/dfinity/agent-js/tree/main/packages/candid) ⭐ 171 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29 - JavaScript and TypeScript library for Candid.
 * [candid-parser-wasm](https://github.com/justblender/candid-parser-wasm) ⭐ 1 | 🐛 0 | 🌐 Rust | 📅 2024-02-13 - JavaScript/TypeScript bindings for "candid\_parser", compiled to WebAssembly.
 
 #### Kotlin
@@ -415,7 +415,7 @@ Candid is an interface description language (IDL) for interacting with canisters
 
 ## Messaging
 
-* [OpenChat](https://github.com/open-ic/open-chat) ⭐ 208 | 🐛 351 | 🌐 TypeScript | 📅 2026-11-27 - An open chat app.
+* [OpenChat](https://github.com/open-ic/open-chat) ⭐ 208 | 🐛 364 | 🌐 TypeScript | 📅 2026-11-28 - An open chat app.
 * [ic-telegram-bot](https://github.com/nomeata/ic-telegram-bot) ⭐ 28 | 🐛 1 | 🌐 Rust | 📅 2022-03-29 - A telegram bot on the Internet Computer
 * [W3NS](https://github.com/miguelToscano/w3ns) ⭐ 1 | 🐛 0 | 🌐 Rust | 📅 2023-08-10 - An Internet Computer service for notifications.
 * [Messity](https://www.messity.com/) - An open and nonproprietary decentralized messaging protocol.
@@ -484,7 +484,7 @@ For Unreal Engine-compatible client libraries, see [C++ agents](#C++).
 
 ## Wallets and Authentication
 
-* [Internet Identity](https://github.com/dfinity/internet-identity) ⭐ 550 | 🐛 72 | 🌐 Rust | 📅 2026-11-27 - Pseudoymous authentication system for the Internet Computer.
+* [Internet Identity](https://github.com/dfinity/internet-identity) ⭐ 550 | 🐛 72 | 🌐 Rust | 📅 2026-11-29 - Pseudoymous authentication system for the Internet Computer.
 * [ICRC-1 Wallet](https://github.com/research-ag/wallet) ⭐ 14 | 🐛 2 | 🌐 TypeScript | 📅 2025-11-19 - Canister-based wallet for ICRC-1 compliant tokens.
 * [AstroX Me](https://astrox.me/#/) - Canister-based mobile/web multi-chain wallet.
 * [Bitfinity](https://wallet.infinityswap.one/) - Chrome extension.
@@ -592,7 +592,7 @@ For Unreal Engine-compatible client libraries, see [C++ agents](#C++).
 ## Decentralized AI
 
 * [anda](https://github.com/ldclabs/anda) ⭐ 447 | 🐛 0 | 🌐 Rust | 📅 2026-11-27 – An AI agent framework built with Rust, powered by ICP and TEEs.
-* [llama\_cpp\_canister](https://github.com/onicai/llama_cpp_canister) ⭐ 89 | 🐛 2 | 🌐 C++ | 📅 2026-11-25 - llama.cpp for the Internet Computer. (Note: used as a backend for [ICGPT](https://icgpt.icpp.world/))
+* [llama\_cpp\_canister](https://github.com/onicai/llama_cpp_canister) ⭐ 89 | 🐛 3 | 🌐 C++ | 📅 2026-11-28 - llama.cpp for the Internet Computer. (Note: used as a backend for [ICGPT](https://icgpt.icpp.world/))
 * [DeVinci](https://github.com/patnorris/DecentralizedAIonIC) ⭐ 30 | 🐛 0 | 🌐 JavaScript | 📅 2025-02-08 - AI chatbot running in user's browser based on open-source LLM and served from the Internet Computer. [Try it here](https://x6occ-biaaa-aaaai-acqzq-cai.icp0.io/).
 * [DeAI Technical Working Group](https://github.com/DeAIWorkingGroupInternetComputer/DeAIWorkingGroupInternetComputer) ⭐ 26 | 🐛 1 | 📅 2025-12-04 - Repo of the ICP DeAI WG with weekly call summaries and additional resources.
 * [ArcMind AI](https://github.com/arcmindai/arcmindai) ⭐ 18 | 🐛 1 | 🌐 Rust | 📅 2026-09-15 - LLM-powered autonomous agent that uses Chain of thoughts for reasoning, taking actions, and completing goals. [Try the app here](https://arcmindai.app)
@@ -603,7 +603,7 @@ For Unreal Engine-compatible client libraries, see [C++ agents](#C++).
 * [Rust-Connect-Py-AI-to-IC](https://github.com/modclub-app/rust-connect-py-ai-to-ic) ⭐ 11 | 🐛 0 | 🌐 Rust | 📅 2024-11-08 - A streamlined open-source tool for deploying Python AI models on ICP.
 * [Cipher AI Vault](https://github.com/supaIC/Cipher-AI-Vault) ⭐ 9 | 🐛 8 | 🌐 TypeScript | 📅 2025-03-15 - Azle-based PoC with in-memory VectorDB & LLM, secure asset & data storage, cycles topup, and multi-wallet authentication, showcasing fully-sandboxed AI on the Internet Computer. [Try it here](https://qehbq-rqaaa-aaaan-ql2iq-cai.icp0.io/)
 * [Tensorflow on ICP](https://github.com/carlosarturoceron/decentAI) ⭐ 9 | 🐛 1 | 🌐 TypeScript | 📅 2024-02-04 - An example that loads and uses a pre-trained model for predictions within a canister running on ICP using Azle.
-* [ic-mnist](https://github.com/smallstepman/ic-mnist) ⭐ 8 | 🐛 0 | 🌐 Rust | 📅 2023-05-25 - MNIST (considered to be `hello world` of machine learning) running on IC using [burn](https://github.com/tracel-ai/burn) ⭐ 16,364 | 🐛 216 | 🌐 Rust | 📅 2026-11-28 crate. [Try it here](https://jsi2g-jyaaa-aaaam-abnia-cai.icp0.io/).
+* [ic-mnist](https://github.com/smallstepman/ic-mnist) ⭐ 8 | 🐛 0 | 🌐 Rust | 📅 2023-05-25 - MNIST (considered to be `hello world` of machine learning) running on IC using [burn](https://github.com/tracel-ai/burn) ⭐ 16,366 | 🐛 219 | 🌐 Rust | 📅 2026-11-28 crate. [Try it here](https://jsi2g-jyaaa-aaaam-abnia-cai.icp0.io/).
 * [yllama](https://github.com/gip/yllama.oc) ⭐ 8 | 🐛 1 | 🌐 Rust | 📅 2024-07-11 - An on-chain Llama 3 inference engine optimized for real-world workloads using non-quantized 8b parameters Llama models.
 * [ICP Agent Kit](https://github.com/justmert/icp-agent-kit) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2025-07-25 - ICP Agent Kit is a comprehensive TypeScript SDK that brings natural language processing (via LangChain) to Internet Computer blockchain operations.
 * [Blueband](https://github.com/acgodson/blueband-db) ⭐ 3 | 🐛 0 | 🌐 Rust | 📅 2026-11-15- An on-chain vector DB for semantic search and document retrieval, optimized for static datasets.
@@ -620,9 +620,9 @@ For Unreal Engine-compatible client libraries, see [C++ agents](#C++).
 
 ## ZK
 
-* [Jolt Verifier Canister](https://github.com/flyq/jolt_verifier_canister) ⭐ 5 | 🐛 0 | 🌐 Rust | 📅 2024-04-19 - A Canister which can verify the proof generated by [Jolt](https://github.com/a16z/jolt) ⭐ 1,067 | 🐛 74 | 🌐 Rust | 📅 2026-11-27 zkVM.
+* [Jolt Verifier Canister](https://github.com/flyq/jolt_verifier_canister) ⭐ 5 | 🐛 0 | 🌐 Rust | 📅 2024-04-19 - A Canister which can verify the proof generated by [Jolt](https://github.com/a16z/jolt) ⭐ 1,067 | 🐛 71 | 🌐 Rust | 📅 2026-11-28 zkVM.
 * [icp-zk-maze](https://github.com/zCloak-Network/icp-zk-maze) ⭐ 3 | 🐛 1 | 🌐 Rust | 📅 2024-04-09 - ZK Maze is a ZK coprocessor developed by zCloak. ZK coprocessor offloads intensive Zero-Knowledge (ZK) computations from traditional blockchains, enabling the creation and verification of Zero-Knowledge Proofs (ZKPs) without revealing private information.
-* [Gnark Plonk Verifer](https://github.com/lightec-xyz/plonk_verifier_on_icp) ⭐ 1 | 🐛 0 | 🌐 Rust | 📅 2025-03-20 - A Canister that can verify proofs generated by [gnark](https://github.com/Consensys/gnark) ⭐ 1,751 | 🐛 98 | 🌐 Go | 📅 2026-11-23 on the BN254 curve.
+* [Gnark Plonk Verifer](https://github.com/lightec-xyz/plonk_verifier_on_icp) ⭐ 1 | 🐛 0 | 🌐 Rust | 📅 2025-03-20 - A Canister that can verify proofs generated by [gnark](https://github.com/Consensys/gnark) ⭐ 1,750 | 🐛 98 | 🌐 Go | 📅 2026-11-23 on the BN254 curve.
 * [Pado zkAttestations](https://github.com/pado-labs/pado-icp) ⭐ 0 | 🐛 1 | 🌐 JavaScript | 📅 2024-03-03 - A The main functionalities provided by zkAttestations are creating attestations from the PADO extension, and recording attestations on the IC network. In addition, the basic attestation framework created in this project supports developers in creating their attestation-based dApps.
 
 ## How it works / Deep dives
@@ -656,4 +656,4 @@ For Unreal Engine-compatible client libraries, see [C++ agents](#C++).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
